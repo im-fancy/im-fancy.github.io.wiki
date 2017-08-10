@@ -5,8 +5,12 @@
 
 使工具或材料通过预先设定规则的加工达到完成一项任务的目的  ——**技术**的定义
 
+为什么能达到这样的效果？
+
+存在于我们对世界和需求的*理解*
+
 
 ### Markdown能够更精确地反映语义
 
 > 所见即所得的外观表现有时不能够精确地反映语义
- [其他人看待Markdown的优势](http://www.jianshu.com/p/a17a8fa10e4a)
+> 其他人看待Markdown的优势 [1](http://www.jianshu.com/p/a17a8fa10e4a) [2](https://sspai.com/post/36610)
