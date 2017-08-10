@@ -9,4 +9,4 @@
 ### Markdown能够更精确地反映语义
 
 > 所见即所得的外观表现有时不能够精确地反映语义
-> [其他人看待Markdown的优势](http://www.jianshu.com/p/a17a8fa10e4a)
+ [其他人看待Markdown的优势](http://www.jianshu.com/p/a17a8fa10e4a)
